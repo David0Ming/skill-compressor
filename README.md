@@ -2,7 +2,7 @@
 
 A Claude Code skill that compresses other skills to cut token cost, based on the [SkillReducer](https://arxiv.org/abs/2603.29919) methodology — empirically validated on 55,315 public skills.
 
-> **中文简介**：这是一个压缩 Claude Code skill 体积、降低 token 成本的 skill。输入任意 `SKILL.md` 路径，输出 `<skill>/.reduced/` 目录（含压缩版 `SKILL.md`、按类型拆分的 `background.md` / `examples.md` / `templates.md`，以及 `REDUCTION_REPORT.md`）。论文 600-skill 对照评估中，压缩后质量**反升 2.8%**——冗余内容会分散 agent 注意力。
+> **中文简介**：这是一个压缩 Claude Code skill 体积、降低 token 成本的 skill。输入任意 `SKILL.md` 路径，输出 `<skill>/.reduced/` 目录（含压缩版 `SKILL.md`、按类型拆分的 `background.md` / `examples.md` / `templates.md`，以及 `REDUCTION_REPORT.md`）。论文 600-skill 对照评估中，压缩后质量**反升 2.8%**，但token消耗大大**减少**——冗余内容会分散 agent 注意力。
 
 ## Why
 
